@@ -7,3 +7,5 @@ http://www.rcpsych.ac.uk/mentalhealthinfo/problems/anxietyphobias/anxiety,panic,
 #### Breathing techniques
 http://www.nhs.uk/conditions/stress-anxiety-depression/pages/ways-relieve-stress.aspx
 http://www.guysandstthomas.nhs.uk/resources/patient-information/therapies/abdominal-breathing.pdf
+#### Sync Your Breath gif
+http://imgur.com/gallery/Huou7Gh
