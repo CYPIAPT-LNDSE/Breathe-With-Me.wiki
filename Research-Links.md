@@ -9,3 +9,6 @@ http://www.nhs.uk/conditions/stress-anxiety-depression/pages/ways-relieve-stress
 http://www.guysandstthomas.nhs.uk/resources/patient-information/therapies/abdominal-breathing.pdf
 #### Sync Your Breath gif
 http://imgur.com/gallery/Huou7Gh
+#### Related apps
+http://www.wired.co.uk/article/flowy
+https://smilingmind.com.au/
