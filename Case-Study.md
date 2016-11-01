@@ -1,12 +1,14 @@
-# Case Study
+![splash_ipad](https://cloud.githubusercontent.com/assets/12380455/19898633/c42562e0-a054-11e6-8568-26b08883c053.png)
 
-### Screencast or Screenshot (needed)
+### Screencast
+
+Screencast can be found [here](https://drive.google.com/drive/folders/0BzAAKt4fbFbgaUszOXp2ZzZsdXc)
 
 ### Client Quote
 
->"Right from the very beginning, my team of developers engaged with the project and made helpful suggestions to guide my idea and ensure the product was the best it could be.  They understood that aesthetics were one of the top priorities and worked hard to ensure the design was calming and consistently high quality. It looks beautiful!"
+>"Right from the very beginning, my team of developers engaged with the project and made helpful suggestions to guide my idea and ensure the product was the best it could be. They understood that aesthetics were one of the top priorities and worked hard to ensure the design was calming and consistently high quality. It looks beautiful! I want to say a big thanks and hope that we can work together again in the future."
 
-> Charlotte Barrett 
+> Charlotte Barrett, Anna Freud Centre
 
 ### Summary
 
@@ -38,4 +40,4 @@ We implemented the following technologies to accomplish this:
 
 ### Team Members
 
-[Sofia Pohjalainen](https://github.com/sofiapoh) | [Noga Inbar](https://github.com/nogainbar) | [Bradley Reeder](https://github.com/bradreeder) | [Kara de la Marck](https://github.com/MarckK) | [Gabriel Perales](https://github.com/gabrielperales) 
+[Sofia Pohjalainen](https://github.com/sofiapoh) | [Noga Inbar](https://github.com/nogainbar) | [Bradley Reeder](https://github.com/bradreeder) | [Kara de la Marck](https://github.com/MarckK) | [Gabriel Perales](https://github.com/gabrielperales)
