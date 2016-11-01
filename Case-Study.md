@@ -2,7 +2,11 @@
 
 ### Screencast or Screenshot (needed)
 
-### Quote from Client (needed)
+### Client Quote
+
+>"I thoroughly enjoyed working with my team of developers at Founders and Coders. Right from the very beginning, they engaged with the project and made helpful suggestions to guide my idea and ensure the product was the best it could be.  My team understood that aesthetics were one of the top priorities as the app needed to provide a calming, focal point that was appealing to the eye. They worked hard to ensure the design was calming and consistently high quality. It looks beautiful! I want to say a big thanks to my team and hope that we could work together again at some point in the future."
+
+> Charlotte Barrett 
 
 ### Summary
 
