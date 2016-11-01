@@ -38,4 +38,4 @@ We implemented the following technologies to accomplish this:
 
 ### Team Members
 
-[Sofia Pohjalainen](https://github.com/sofiapoh), [Noga Inbar](https://github.com/nogainbar), [Bradley Reeder](https://github.com/bradreeder), [Kara de la Marck](https://github.com/MarckK), [Gabriel Perales](https://github.com/gabrielperales) 
+[Sofia Pohjalainen](https://github.com/sofiapoh) | [Noga Inbar](https://github.com/nogainbar) | [Bradley Reeder](https://github.com/bradreeder) | [Kara de la Marck](https://github.com/MarckK) | [Gabriel Perales](https://github.com/gabrielperales) 
