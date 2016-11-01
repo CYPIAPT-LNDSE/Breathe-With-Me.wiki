@@ -4,7 +4,7 @@
 
 ### Client Quote
 
->"I thoroughly enjoyed working with my team of developers at Founders and Coders. Right from the very beginning, they engaged with the project and made helpful suggestions to guide my idea and ensure the product was the best it could be.  My team understood that aesthetics were one of the top priorities and worked hard to ensure the design was calming and consistently high quality. It looks beautiful! I hope that we can work together again at some point in the future."
+>"Right from the very beginning, my team of developers engaged with the project and made helpful suggestions to guide my idea and ensure the product was the best it could be.  They understood that aesthetics were one of the top priorities and worked hard to ensure the design was calming and consistently high quality. It looks beautiful! I hope that we can work together again at some point in the future."
 
 > Charlotte Barrett 
 
